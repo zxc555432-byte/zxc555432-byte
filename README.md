@@ -19,7 +19,7 @@ Ingredient rabbit holes, kitchen experiments, and the occasional “this looked 
 
 ## 🔗 傳送門 / Portals
 
-- [個人網站 / Personal website](https://chwn.cc)
+- [個人網站預覽 / CHWN preview](https://chwn-web.zxc555432.workers.dev/zh-tw/)
 - [GitHub](https://github.com/zxc555432-byte)
 
 <sub>現在進度：把事情弄清楚。副作用：開了更多分頁。<br />Current status: making things clearer. Side effect: more tabs.</sub>
